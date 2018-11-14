@@ -1,5 +1,6 @@
 # Installation 
 1. Create a virtual env (superset-venv) with python 3.6.6
+(Install python3.6.6 with `./configure --enable-loadable-sqlite-extensions && make && sudo make install`)
 2. Install superset 
 `pip install superset`
 3. Create an admin user (you will be prompted to set a username, first and last name before setting a password)
