@@ -9,6 +9,8 @@
 5. Create default roles and permissions `superset init`
 6. Run `python import_supersetdata.py hostname db_name user "password" 2` (This script should be run as a cron job so as to get data updated daily)
 6. Run `superset import_datasources -p superset_2.yaml` to restore the db, table, table_columns and table metrices.
+7. Click Sources -> Edit "ILP" Database -> In `SQLAlchemy URI` give `postgresql://username:XXXXXXXXXX@host/dbname`.
+(This is because when you load the superset_2.yaml, it may be backed-up from staging or dev, so .yaml file will have its configuration which won't work with your current instance)
 7. To start a development web server on port 8088, use -p to bind to another port, `superset runserver -d`
 8. Login to Superset UI -> Manage -> Import Dashboards -> Choose the three dashboards for the repo.
 9. Now you'll be able to see the data in the `Dashboards`.
