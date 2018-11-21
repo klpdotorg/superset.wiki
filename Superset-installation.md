@@ -14,3 +14,9 @@
 7. To start a development web server on port 8088, use -p to bind to another port, `superset runserver -d`
 8. Login to Superset UI -> Manage -> Import Dashboards -> Choose the three dashboards for the repo.
 9. Now you'll be able to see the data in the `Dashboards`.
+
+
+## How the Superset UI changes deployed.
+1. Make the necessary changes in the dashboard on any server.
+2. Export the dashboard and rename/save the file in repo.
+3. Import it on different servers from the UI
