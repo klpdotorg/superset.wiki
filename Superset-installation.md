@@ -15,6 +15,7 @@
 6. Run `python import_supersetdata.py hostname db_name user "password" 2` (This script should be run as a cron job so as to get data updated daily)
 
 6. Run `superset import_datasources -p superset_2.yaml` to restore the db, table, table_columns and table metrices.
+- So once we make the dashboard, we export it to save the datasources and its structure, this saved datasource can be used to load into other servers to replicate.
 (More on Exporting and importing datasources: https://superset.incubator.apache.org/import_export_datasources.html#importing-and-exporting-datasources)
 
 7. Click Sources -> Edit "ILP" Database -> In `SQLAlchemy URI` give `postgresql://username:XXXXXXXXXX@host/dbname`.
