@@ -25,12 +25,14 @@ So once we make the dashboard, we export it to save the datasources and its stru
 
 7. To start a development web server on port 8088, use -p to bind to another port, `superset runserver -d`
 
-8. Login to Superset UI -> Click Sources -> Edit "ILP" Database -> In `SQLAlchemy URI` give `postgresql://username:XXXXXXXXXX@host/dbname`.
+8. Open localhost:8088 or superset.[dev|staging].ilp.org.in
+
+9. Login to Superset UI -> Click Sources -> Edit "ILP" Database -> In `SQLAlchemy URI` give `postgresql://username:XXXXXXXXXX@host/dbname`.
 (This is because when you load the superset_2.yaml, it may be backed-up from staging or dev, so .yaml file will have its configuration which won't work with your current instance)
 
-9. Login to Superset UI -> Manage -> Import Dashboards -> Choose the three dashboards for the repo.
+10. Login to Superset UI -> Manage -> Import Dashboards -> Choose the three dashboards for the repo.
 
-10. Now you'll be able to see the data in the `Dashboards`.
+11. Now you'll be able to see the data in the `Dashboards`.
 
 
 ## How the Superset UI changes deployed.
